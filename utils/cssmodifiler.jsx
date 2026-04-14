@@ -1,0 +1,1 @@
+export const paddingColumns = 'pe-1 ps-1';
